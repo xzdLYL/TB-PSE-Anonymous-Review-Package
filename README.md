@@ -46,6 +46,3 @@ The evaluation script reports mean relative error, RMSE, mean predicted standard
 
 The package was locally validated with the released anonymous subset; see `VALIDATION.md` for a sanity-check run.
 
-## Anonymous Review Note
-
-This package is intended for anonymous peer review. Please keep repository metadata anonymous until the manuscript is accepted.
